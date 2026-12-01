@@ -1,0 +1,2083 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata" generated="2026-11-03T21:06:57">
+<q_contract_web_2>
+<id>175</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>od 2006</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Služby systémové podpory komunikační infrastruktury HelloBank (dříve Cetelem)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1475</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2024</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Audit a návrh zvýšení bezpečnosti systémů řízení a monitoringu datového centra dle standardu ISA/IEC 62443</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1474</id>
+<zakaznik>Československá obchodní banka, a. s.</zakaznik>
+<rok_od>2024</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Odborné konzultace při přípravě stěhování infrastruktury datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1466</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2024</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Vývojář infrastruktury Ansible/Python pro projekt automatizace infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1454</id>
+<zakaznik>Česká exportní banka, a.s.</zakaznik>
+<rok_od>2024</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Migrace uživatelů ČEB do prostředí Microsoft365</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1482</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2024</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Zajištění servisu a technické podpory pro technologickou komunikační infrastrukturu</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1434</id>
+<zakaznik>	ÚJV Řež, a. s.</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Koncepce strategického rozvoje komunikační a bezpečnostní infrastruktury pro Ústav jaderného výzkumu Řež</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1428</id>
+<zakaznik>Česká exportní banka, a.s.</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Implementace bezpečnostních doporučení v síti ČEB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1439</id>
+<zakaznik>Generální finanční ředitelství</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Katalog služeb pro zajištění činností Security Operations Centra pro vybrané informační systémy Finanční správy České republiky</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1443</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Vývojář infrastruktury Ansible/Python pro projekt automatizace provozu infrastruktury v datových centrech</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1444</id>
+<zakaznik>Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Poskytování konzultačních služeb architekta bezpečnosti</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1435</id>
+<zakaznik>Generální finanční ředitelství</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Analýza stavu, stanovení prerekvizit a návrh katalogu služeb IdM/IAM</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1411</id>
+<zakaznik>Agentura pro podporu podnikání a investic CzechInvest</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Zpracování koncepce rozvoje LAN/WAN a revize upgrade sítí</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1406</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Návrh a konfigurace zabezpečeného vzdáleného připojení zahraničních poboček do datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1445</id>
+<zakaznik>Hello Bank (subdodávka)</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Migrace LAN Cisco pro Hello Bank</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1418</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2023</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Konzultacní služby pro návrh síťové vrstvy korporátního datového centra a dodávku podkladů pro PTK a BOM</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1385</id>
+<zakaznik>Česká exportní banka, a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Poskytování technické podpory datové infrastruktury ČEB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1361</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Technická a konzultační podpora architekta bezpečnostní infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1370</id>
+<zakaznik>Generální finanční ředitelství</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Zpracování analýzy dopadů (BIA) pro Automatizovaný daňový informační systém (ADIS)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1367</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Technická podpora při migraci a přípravě služeb DRC a strategie nákupu a standardy infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1394</id>
+<zakaznik>České Radiokomunikace a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Odborná oponentura změn koncepce DC Zbraslav ve fázi DÚR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1365</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Odborná podpora migrace datových center (primární, záložní, disaster recovery)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1369</id>
+<zakaznik>České Radiokomunikace a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Odborná podpora při hodnocení nabídek v rámci RFP na zpracovatele projektu nového DC Zbraslav včetně posouzení návrhu architektonické souteže</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1392</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Migrace komunikační a bezpečnostní infrastruktury v datovém centru Hello Bank</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1379</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Krizové řízení a poskytování odborných konzultací při obnově po útoku Ransomware HIVE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1380</id>
+<zakaznik>České Radiokomunikace a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Přípravné práce na projektu DC Zbraslav - do úrovně dokumentace návrhu DC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1368</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2022</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Plánování a realizace prostředí KIIS pro systémy ČEZ Distribuce v korporátním datovém centru Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1335</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Příprava síťového prostředí a migrace do disaster recovery datacentra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1347</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Koordinace rozvoje a provozu bezpečnostních technologií MHMP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1342</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2022</rok_do>
+<projekt>Odborná podpora migrace korporátního datového centra Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1317</id>
+<zakaznik>Česká exportní banka, a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Analýza současného stavu síťové infrastruktury ČEB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1326</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Optimalizace síťové infrastruktury Hellobank</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1334</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Technická podpora při přípravě služeb DR datacentra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1338</id>
+<zakaznik>ČD - Telematika a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Implementace centrální části řešení administrativní WiFi sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1344</id>
+<zakaznik>Generální finanční ředitelství</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Návrh bezpečnostních prerekvizit IdM/IAM v návaznosti na nRDS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1353</id>
+<zakaznik>AUTOCONT a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Poskytnutí odborných konzultací při přípravě provozních procesů a katalogu služeb souvisejících s CMS2 pro NAKIT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1331</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2021</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Odborná podpora prostředí KIIS ČEZ Distribuce v datovém centru</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1286</id>
+<zakaznik>Ředitelství silnic a dálnic ČR</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Projektové řízení aktivit ŘSD ČR v oblasti ICT a odborná podpora v oblasti projektů komunikační a bezpečnostní infrastruktury a datových center</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1257</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2024</rok_do>
+<projekt>Komplexní technická podpora pro technologickou komunikační infrastrukturu metra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1302</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2021</rok_do>
+<projekt>Odborné konzultace pro oblast architektury síťového prostředí</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1274</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Analýza a návrh připojení městských částí do sítě MePNet</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1266</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Poskytování služeb technické podpory ICT komunikační infrastruktury a bezpečnosti</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1283</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Konzultační podpora v průběhu VŘ „Poskytování telekomunikačních služeb“</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1285</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Příprava síťového prostředí datového centra pro cloudové prostředí</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1298</id>
+<zakaznik>AUTOCONT a.s.</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Poskytnutí odborných konzultací při přípravě provozních procesů a katalogu služeb souvisejících s CMS2 pro NAKIT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1299</id>
+<zakaznik>Severočeské doly a.s.</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Provedení analýzy komunikační infrastruktury SD a.s., její vyhodnocení a formulace doporučení pro stabilizaci a optimalizaci sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1275</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2020</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Řízení projektu bezpečného připojení 22 městských částí do metropolitní sítě MePNet a ke službám CMS2</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1247</id>
+<zakaznik>Správa železnic, státní organizace</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2023</rok_do>
+<projekt>Technická podpora LAN a WiFi</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1246</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Konzultační a poradenské služby v oblasti budoucího řešení datového centra společnosti ČEPS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1234</id>
+<zakaznik>Správa železnic, státní organizace</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Odborné poradenské a konzultační služby spojené s přípravou VZ na &quot;Obnovu aktivních prvků&quot;.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1235</id>
+<zakaznik>Správa železnic, státní organizace</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Vypracování návrhu řešení a zajištění technické podpory administrativní WiFi sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1236</id>
+<zakaznik>STÁTNÍ TISKÁRNA CENIN, státní podnik</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Odborné konzultace a dozor při implementaci LAN/WAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1245</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Odborná spolupráce na vytvoření ICT koncepce MHMP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1248</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Asistovaný provoz nové komunikační infrastruktury KDC ETU</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1249</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Studie proveditelnosti konsolidace infrstruktury datových center</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1252</id>
+<zakaznik>Komerční sektor</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Highlevel design ICT infrastruktury datového centra pro HomeCredit China</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1262</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Analýza stávajícího a cílového stavu Mepnet</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1240</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2019</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Příprava technické části ZD na RS „Poskytování telekomunikačních služeb“</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1183</id>
+<zakaznik>Samospráva</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Zpracování ucelené koncepce výstavby, provozu a rozvoje Datových center města</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1180</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Implementace VPN bran Cisco ASA</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1218</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Příprava koncepce nové LAN / WAN infrastruktury a plánu integrace</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1177</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Technická podpora projektu výstavby datového centra ČEZ ICT Services non-IT část</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1179</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Implementace a nastavení klientů nové VPN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1182</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Odborná podpora pro Veřejnou zakázku na výběr dodavatele a pilotní implementaci TSDŘ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1195</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Supervize dodávky a implementace infrastruktury Jednotné integrační platformy</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1219</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Technická podpora projektu výstavby korporátního datového centra Skupiny ČEZ - IT část</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1185</id>
+<zakaznik>Univerzita Karlova</zakaznik>
+<rok_od>2018</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Návrh řešení WiFi pro studentský kampus Univerzity Karlovy v lokalitě Troja</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1164</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Technická podpora projektu výstavby datového centra ČEZ ICT Services - IT část</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1148</id>
+<zakaznik>WOOD &amp; Company Financial Services, a.s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Zjišťování a řízení zranitelností ICT infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1163</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Design a implementace jednotného IP prostoru pro propojení datových center Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1162</id>
+<zakaznik>STÁTNÍ TISKÁRNA CENIN, státní podnik</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Vypracování ZD pro realizaci LAN komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1140</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2018</rok_do>
+<projekt>Poskytování služeb technické podpory ICT komunikační infrastruktury a bezpečnosti</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1158</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Zpracování vyhodnocení diagnostiky zátěže komunikační infrastruktury datového centra CDP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1124</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Poskytnutí služeb v oblasti projektového vedení a technické podpory projektu Výstavba datového centra Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1128</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Příprava technické části zadávací dokumentace a odborná podpora pro Veřejnou zakázku na výběr dodavatele samostatného telekomunikačního systému pro účely dispečerského řízení ČEZ Distribuce (2017)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1133</id>
+<zakaznik>Státní pozemkový úřad</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Monitoring IP toků v síti, Proof Of Concept a zpracování technické zadávací dokumentace</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1138</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Analýza a design síťových úprav (přepínače, směrovače a loadbalancery), implementace a dokumentace pro kritickou informační infrastrukturu (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1154</id>
+<zakaznik>Městská část Praha 8</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Vstupní a rozdílová analýza (GAP) GDPR, včetně implementace všech dílčích kroků vedoucích k dosažení souladu s GDPR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1150</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Analýza videokonferenčního řešení SŽDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1151</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Úprava konfigurací, kontrola a analýza provozu přes FW technologické sítě metra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1152</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Implementace testovacího prostredí do stávající VPN infrastruktury CEZ a konfigurace VPN brány pro testovací a zátežový provoz klientů</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1167</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Odborné konzultace při přípravě zadávací dokumentace pro obnovu LAN a WAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1156</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Stavební připravenost TSDŘ – koncepce technické specifikace vzorové projektové dokumentace</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1144</id>
+<zakaznik>Městská část Praha 8</zakaznik>
+<rok_od>2017</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Analýza rozsahu požadavků na CRM</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1098</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Optimalizace síťové infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1105</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Poskytování technické podpory a konzultací pro komunikační a bezpečnostní infrastrukturu a servery Ministerstva kultury ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1114</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Projektové vedení dodávky a architektonického rozvoje projektů v oblasti telekomunikací</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1113</id>
+<zakaznik>Utilitní sektor</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2017</rok_do>
+<projekt>Studie proveditelnosti datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1088</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Expertní podpora pro konfigurační práce LAN core datových center Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1075</id>
+<zakaznik>Utilitní sektor</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Rozvaha pro studii proveditelnosti Datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1078</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Servis a údržba serverů TS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1079</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Příprava technické části zadávací dokumentace a odborná podpora pro Veřejnou zakázku na výběr dodavatele samostatného telekomunikačního systému pro účely dispečerského řízení ČEZ Distribuce</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1095</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Zpracování plánu preventivních a nápravných opatření k zajištění provozu stávající kvality služeb na
+infrastrukture poskytující služby pro kritickou informační infrastrukturu</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1080</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Poskytnutí služeb v oblasti projektového vedení a technické podpory projektu Výstavba datového centra Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1094</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Aktualizace prvků technologické sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1099</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Poskytnutí konzultací v oblasti komunikační infrastruktury pro Porsche ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1106</id>
+<zakaznik>Městská část Praha 8</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Projektová podpora při přípravě veřejné zakázky &quot;Redundance páteřní datové sítě&quot;</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1109</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Konzultace v oblasti konfigurace komunikační a bezpečnostní infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1118</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Rekonfigurace telekomunikační a bezpečnostní infrastruktury datového centra Lesy ČR v Hradci Králové</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1120</id>
+<zakaznik>SimpleCell Networks a.s.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Poskytnutí odborných konzultací na projektu IoT pro ČEZ, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1092</id>
+<zakaznik>Clarystone s.r.o.</zakaznik>
+<rok_od>2016</rok_od>
+<rok_do>2016</rok_do>
+<projekt>Instalace a konfigurace zařízení FlowMon</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1046</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2019</rok_do>
+<projekt>Technická podpora LAN a WiFi GŘ SŽDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1045</id>
+<zakaznik>Lesy České republiky, s. p.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Informační strategie 2015-2019 pro Lesy ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1015</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Konfigurace FW technologické sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1028</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Konfigurační změny a konzultace k technologické síti metra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1030</id>
+<zakaznik>Lesy České republiky, s. p.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Analýza a návrh řešení bezpečnosti komunikační infrastruktury společnosti Lesy ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1032</id>
+<zakaznik>Lesy České republiky, s.p.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Příprava technické části ZD pro &quot;Poskytování základních a volitelných telekomunikačních služeb pro stacionární komunikaci&quot;</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1035</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Projektové vedení a technická podpora projektu výstavby datového centra ČEZ ICT Services</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1036</id>
+<zakaznik>Lesy České republiky, s. p.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Analýza a návrh řešení bezpečnosti komunikační infrastruktury společnosti Lesy ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1070</id>
+<zakaznik>TV Nova s.r.o.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Zajištění technické podpory řešení FlowMon</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1053</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Implementace a konfigurace síťových prvků do datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1056</id>
+<zakaznik>Česká pošta, s.p.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Katalog služeb a provisioning pro systém CMS2.0 České pošty (subdodávka pro AutoCont CZ a.s.)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1060</id>
+<zakaznik>Státní ústav pro kontrolu léčiv</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Odborné poradenství a práce (správa, konfigurace, konzultace) v oblasti správy technologií bezpečnostního perimetru SÚKL</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1063</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Poskytování konzultačních služeb při přípravě a realizaci výběru mobilního telekomunikačního operátora</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1064</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Migrace technologie Cetelem</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1066</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Vytvoření technických návrhů konvergované WAN sítě skupiny ČEZ a samostatného telekomunikačního systému pro účely dispečerské řízení ČEZ Distribuce</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1052</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2015</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Odborné konzultace a konfigurace firewallů</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1039</id>
+<zakaznik>INVEA-TECH a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Poskytování L1 podpory pro zákazníka Telco Pro Services</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1006</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Studie proveditelnosti na úpravu napájení ICT systémů v datových centrech</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>975</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Studie proveditelnosti řešení korporátních datových center pro Skupinu ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>980</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Testy a vyhodnocení zranitelnosti bezdrátové komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>981</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Implementace připojení FW datového centra do WAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>990</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Optimalizace síťových prvků</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>988</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Implementační projekt integrace firewallů do technologické sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>972</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Externí podpora při řízení odstávky datového centra Skupiny ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>993</id>
+<zakaznik>TV Nova s.r.o.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Upgrade stávající komunikační a bezpečnostní infrastruktury společnosti CET 21 v rámci ČR v souvislosti se změnami externích připojení</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>994</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Převzetí správy L2/L3 infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>995</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Technická pomoc při migraci z legacy transportních technologií</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>996</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Instalace, základní konfigurace a zprovoznění dvojice redundantních firewallů</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1001</id>
+<zakaznik>Ministerstvo kultury</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Analýza stavu prostředí a návrh bezpečnostních opatření pro dosažení souladu se zákonem o kybernetické bezpečnosti</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>1014</id>
+<zakaznik>Clarystone s.r.o.</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Rozšíření řešení Cisco ISE pro řízení přístupu zařízení do pevné sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>991</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Upgrade WiFi v LAN SŽDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>987</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2014</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Návrh segmentace Technologické sítě DPP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>921</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2020</rok_do>
+<projekt>Technická podpora komunikační infrastruktury DC a LAN v rámci ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>915</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Komplexní odborné konzultace při přípravě a realizaci dispečerského telefonního pracoviště (DTP) v telekomunikační síti ČEPS, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>974</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Odborná podpora v rámci přípravy Smlouvy o poskytování služeb mezi TPS a ČEZ ICTS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>928</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Poskytování konzultačních služeb při přípravě a realizaci výběru mobilního telekomunikačního operátora pro ČEPS, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>946</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Konzultační ICT podpora formou bodyshoppingu pro společnost Fortuna Game</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>936</id>
+<zakaznik>ČD - Telematika a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Poradenské služby v oblasti sítí elektronických komunikací, jejich návrhu, provozu a rozvoje</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>923</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Vypracování projektové dokumentace pro datovou síť ve stanicích metra na trase B a centrálním dispečinku DP Praha</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>920</id>
+<zakaznik>Centrum ICT služeb spol. s r.o.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Poradenské a konzultační služby v oblasti plánování, realizace a provozu datových center</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>914</id>
+<zakaznik>Česká televize</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Konzultační služby při přípravě přepojení perimetru datové sítě ČT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>926</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Vypracování projektové dokumentace pro páteřní datovou síť metra DP Praha</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>932</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Konzultační podpora konsolidace ICT infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>943</id>
+<zakaznik>Dopravní podnik hl. m. Prahy, akciová společnost</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Realizace Technologické Sítě včetně dohledového systému pro DP Praha</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>949</id>
+<zakaznik>Univerzita Pardubice</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Vypracování koncepce rozvoje ICT prostředí Univerzity Pardubice s dlouhodobým výhledem</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>954</id>
+<zakaznik>Státní správa</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Redesign IP konektivity komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>964</id>
+<zakaznik>Univerzita Pardubice</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Posouzení technické části zadávací dokumentace z pohledu souladu se ZVZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>913</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Odborná podpora v rámci projektu Outsourcing služeb telekomunikační infrastruktury - Příprava zadávací dokumentace a podpora v rámci VŘ na poskytovatele</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>927</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Konzultace v oblasti bezpečnostní a komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>966</id>
+<zakaznik>Telco Pro Services, a. s.</zakaznik>
+<rok_od>2013</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Vypracování migračních scénářů z legacy transportních technologií</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>845</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Návrh a realizace IP telefonie a videokonferenčního řešení v telekomunikační síti ČEPS, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>892</id>
+<zakaznik>Česká televize</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Profylaxe síťové infrastruktury LAN ČT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>856</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Cílový koncept bezpečnostní a komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>858</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Konzultace v oblasti konsolidace ICT infrastruktury ČEZ ICT Services, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>860</id>
+<zakaznik>CETELEM ČR, a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Upgrade core části páteřní sítě Cetelem</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>864</id>
+<zakaznik>Česká televize</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Analýza komunikační infrastruktury LAN ČT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>865</id>
+<zakaznik>Magistrát hlavního města Prahy</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Analýza komunikace klient-server systému ISKŘ MHMP se zaměřením na vyloučení chyb v rámci síťové části komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>879</id>
+<zakaznik>Česká televize</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Aktualizace dokumentace síťové infrastruktury LAN ČT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>901</id>
+<zakaznik>CET 21 spol.s.r.o.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Implementace SW presence server a Cisco Jabber for Everyone</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>903</id>
+<zakaznik>ČD - Telematika a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Zpracování studie řešení WAN sítě pro České Dráhy</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>868</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2012</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Příprava zadávací dokumentace pro outsourcing služeb telekomunikační infrastruktury ČEZ ICT Services</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>786</id>
+<zakaznik>ČD - Telematika a.s.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2013</rok_do>
+<projekt>Poskytování technické podpory a konzultací při správě komunikační infrastruktury IPNET</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>843</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Konzultace, návrh a implementace síťové části projektu (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>787</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Popis telekomunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>758</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Exit strategie pro outsourcing datového centra RWE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>849</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Příprava zadávací dokumentace pro outsourcing služeb telekomunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>781</id>
+<zakaznik>ČD - Telematika a.s.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Návrh technické podoby sítě Railnet a systému pro její správu a řízení</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>827</id>
+<zakaznik>CET 21 spol.s r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Implementace opensource SIP GW</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>798</id>
+<zakaznik>ČEZ, a.s.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Konzultační služby při podpoře konsolidačních ICT projektů a při přípravě roadmapy ICT infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>799</id>
+<zakaznik>CET 21 spol.s r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Migrace Cisco Unified Call Manager na verzi 8.5</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>801</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Návrh a implementace síťové části projektu kritické informační infrastruktury (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>806</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Analýza LAN SŽDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>817</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Příprava technické zadávací dokumentace a projektového záměru pro outsourcing telekomunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>824</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2011</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Optimalizace LAN SŽDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>641</id>
+<zakaznik>Správa železniční dopravní cesty, státní organizace</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Zpracování technických specifikací a provozního nasazení technologie VPN včetně definice nových služeb</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>661</id>
+<zakaznik>Ministerstvo spravedlnosti</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Zpracování technického projektu pro modernizaci sítě WAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>673</id>
+<zakaznik>Univerzita Pardubice</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Poskytnutí odborných konzultací pro výběrové řízení „Rozšíření a modernizace strukturovaných sítí“</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>677</id>
+<zakaznik>STÁTNÍ TISKÁRNA CENIN, státní podnik</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Posouzení nabídek na servisní činnosti pro DC Vápenka</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>679</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Návrh optimalizace telekomunikační infrastruktury a analýza Telco služeb z pohledu možnosti outsourcingu služeb telekomunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>688</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Návrh optimalizace komunikační a bezpečnostní infrastruktury ČEZ ICT Services</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>701</id>
+<zakaznik>CET 21 spol.s r.o.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Upgrade Cisco Unified Call Manager na verzi 8 pro společnost CET 21</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>708</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Návrh infrastruktury veřejného klíče (PKI) pro NET4GAS, s.r.o.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>709</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Optimalizace ICT komunikační a bezpečnostní infrastruktury ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>747</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Design architektury a funkcionality připojení DC, vytvoření demo LABu</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>680</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Konzultace strategie pro outsourcing datových center ČEZ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>710</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2010</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Proof of concept upgrade Cisco Unified Call Manager na verzi 8</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>636</id>
+<zakaznik>STÁTNÍ TISKÁRNA CENIN, státní podnik</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2014</rok_do>
+<projekt>Vytvoření technického a bezpečnostního řešení propojení sítí Národního datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>596</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2012</rok_do>
+<projekt>Technická podpora systému IDS/IPS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>634</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Poskytování konzultačních služeb a inženýrské činnosti při budování nové telekomunikační infrastruktury ČEPS, a.s</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>598</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Připojení RWE k síti Internet - analýza a návrh konceptu řešení</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>615</id>
+<zakaznik>Univerzita Pardubice</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Obecný návrh rozvoje MAN sítě Univerzity Pardubice</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>608</id>
+<zakaznik>ČEPS, a.s.</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Vypracování návrhu technického řešení nové telekomunikační sítě ČEPS, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>613</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Konzultace pro projekt WiFi v rámci expertní skupiny MHMP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>584</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Audit WiFi sítě Praha</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>602</id>
+<zakaznik>Ministerstvo zemědělství</zakaznik>
+<rok_od>2009</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Definice a aktualizace parametrů služeb spojených se správou a provozem infrastruktury ICT a služeb pro outsourcing ICT Mze</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>517</id>
+<zakaznik>NETPROSYS, s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2011</rok_do>
+<projekt>Technická podpora IPT (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>435</id>
+<zakaznik>NETPROSYS, s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Návrh a implementace VPN (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>526</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Readresace IP komunikační infrastruktury (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>484</id>
+<zakaznik>RWE IT Czech s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Technická podpora komunikační infrastruktury datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>521</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Návrh konsolidace datových center a optimalizace WAN sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>434</id>
+<zakaznik>NETPROSYS, s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Nasazení 802.1x do MAN sítě (akademický sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>417</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Projekt strategie rozvoje komunikační infrastruktury pro E.ON ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>451</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Oponentura infrastrukturních projektů a návrh optimalizace provozu</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>437</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Instalace FW pro MSP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>443</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Návrh topologie sítě pro projekt DAPF - digitalizace archivu programového fondu České Televize</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>160</id>
+<zakaznik>Statutární město Brno</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Datové centrum městského komunikačního systému města Brna</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>565</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Návrh a implementace CSM a upgrade IDS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>471</id>
+<zakaznik>NETPROSYS, s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Projekt a implementace VoIP (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>455</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Troubleshooting QoS na MPLS síti</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>564</id>
+<zakaznik>Hlavní město Praha</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Audit WiFi sítě Praha</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>536</id>
+<zakaznik>NETPROSYS, s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Konsolidace komunikační infrastruktury společnosti Čepro, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>535</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Troubleshooting FW pro Unicredit</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>496</id>
+<zakaznik>CET 21 spol.s r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Upgrade Cisco Call Manager</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>486</id>
+<zakaznik>RWE IT Czech s.r.o.</zakaznik>
+<rok_od>2008</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Odborné servisní služby pro aktivní síťové prvky datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>286</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2015</rok_do>
+<projekt>Technická SW a HW podpora LAN RWE Transgas a JMP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>356</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Rozšířená technická podpora DWDM a Crypto sítě ČNB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>355</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2010</rok_do>
+<projekt>Rozšířená technická podpora LAN sítě ČNB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>427</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Nasazení CSA do sítě RWE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>214</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2009</rok_do>
+<projekt>Technická podpora systému IDS/IPS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>389</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Instalace aktivních prvků v datovém centru ČSOB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>282</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Spolupráce při rozšíření LAN DC ETE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>280</id>
+<zakaznik>Letiště Praha, s.p.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Odborný posudek na &quot;Upgrade průmyslové bezdrátové sítě WiFi Letiště Praha, s.p.&quot;</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>278</id>
+<zakaznik>Česká pošta, s.p.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Poradenství při VŘ na poskytovatele datových a hlasových služeb</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>369</id>
+<zakaznik>Ministerstvo zemědělství</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Technická část zadávací dokumentace pro VŘ &quot;Nákup PC a monitorů&quot; pro MZE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>269</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Prováděcí projekt regionální páteřní sítě</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>262</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Posouzení návrhu realizace MAN Olomouc</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>267</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Technická podpora Transgas LAN a JMP LAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>401</id>
+<zakaznik>Saab Czech s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Systémová integrace EPS, slaboproudé elektroinstalace a dalších systémů pro centrum letadel Mošnov</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>409</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Oponentura Technického projektu MAN Olomouc</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>362</id>
+<zakaznik>T-Systems Czech Republic a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Realizace statistik hlasového provozu IPT (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>397</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Analýza rozvoje komunikační sítě E.ON východ</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>384</id>
+<zakaznik>Univerzita Pardubice</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Obecný návrh rozvoje MAN sítě Univerzity Pardubice s dlouhodobým výhledem</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>363</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Návrh optimalizace LAN/WAN komunikační infrastruktury RWE ECS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>359</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Konzultační služby při implementaci páteřní komunikační sítě společnosti E.ON, instalace a zprovoznění monitoringu</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>350</id>
+<zakaznik>ANECT a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Technická podpora FW soustavy pro GŘC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>348</id>
+<zakaznik>ČEZ ICT Services, a.s.</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Analýza možného vlivu WAN na funkcionalitu klient-server aplikace GIS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>340</id>
+<zakaznik>Ministerstvo zemědělství</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Konzultační služby při zpracování technické části zadávací dokumentace pro VŘ na poskytování ICT služeb pro MZE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>339</id>
+<zakaznik>Univerzita Karlova v Praze</zakaznik>
+<rok_od>2007</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Aplikace &quot;Výjezdy pracovníků PřF UK&quot;</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>144</id>
+<zakaznik>RWE IT Czech s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2008</rok_do>
+<projekt>Technická podpora a servis síťové infrastruktury CDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>126</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2007</rok_do>
+<projekt>Softwarový servis a technická podpora v ČNB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>152</id>
+<zakaznik>RWE IT Czech s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Analýza provozu pro přípravu bezpečnostních politik v CDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>129</id>
+<zakaznik>NextiraOne Czech s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Optimalizace datových sítí (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>132</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Technická podpora a servis síťové infrastruktury datového centra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>147</id>
+<zakaznik>RWE IT Czech s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Výběr platformy IDS - Návrh a implementace řešení pro detekci a hlášení bezpečnostních incidentů v CDC</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>148</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Projektové práce a konfigurace prvků Cisco (státní správa)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>150</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Poskytování supportu a konzultací souvisejících s provozem a rozvojem LAN Limuzská</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>199</id>
+<zakaznik>Fakultní nemocnice v Motole</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Revize návrhu rozvoje komunikační infrastruktury FN Motol</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>2</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Technická podpora systému IDS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>166</id>
+<zakaznik>Československá obchodní banka, a. s.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Testy komunikační infrastruktury LAN ČSOB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>170</id>
+<zakaznik>Pražská energetika, a.s.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Koncepce sítě skupiny PRE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>172</id>
+<zakaznik>ČEZnet, a.s.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Vývoj a implementace dokumentačního SW pro datovou síť MPLS společnosti ČEZnet, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>179</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Konzultace při implementaci CallCentra</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>188</id>
+<zakaznik>Pražská energetika, a.s.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Vypracování koncepce sítě MAN skupiny PRE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>190</id>
+<zakaznik>CISCO SYSTEMS (Czech Republic) s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Testování technologie Cisco pro Telefónica O2 Czech Republic,a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>153</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Řešení pro vzdálený přístup do sítě RWE ECS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>191</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2006</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Zpracování technického projektu integrace LAN sítí JMP, SČP, STP a ZČP do páteřní MPLS komunikační infrastruktury provozované RWE ECS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>13</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Implementace páteřní sítě MPLS IP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>16</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2006</rok_do>
+<projekt>Technická podpora sítě RWE LAN JMP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>27</id>
+<zakaznik>Cisco Systems Slovakia, spol. s r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Konzultační služby (testy interoperability)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>28</id>
+<zakaznik>Střední průmyslová škola a Vyšší odborná škola Písek</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Vypracování projektové dokumentace k LAN SPŠ a VOŠ a MAN Písek</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>4</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Konzultace při implementaci systému IDS pro společnost E.ON</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>25</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Systémový a implementační projekt, testy MPLS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>24</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Projektová dokumentace pro výstavbu sítě MAXPROGRES - redundance WAN - MPLS</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>18</id>
+<zakaznik>ČEZnet, a.s.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Návrh začlenění akvizice ČEZnet v Rumunsku do komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>31</id>
+<zakaznik>ČEZnet, a.s.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Návrh začlenění akvizice ČEZnet v Bulharsku do komunikační infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>11</id>
+<zakaznik>RWE Interní služby, s.r.o.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Konzultace při implementaci centrálního připojení k Internetu a MPLS páteři</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>106</id>
+<zakaznik>Vegacom a.s.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Konverze jádra MISNet na Metro Ethernet</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>8</id>
+<zakaznik>ČEZnet, a.s.</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Poskytnutí konzultační podpory v oblasti komunikací a IT</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>6</id>
+<zakaznik>Technické sítě Brno, akciová společnost</zakaznik>
+<rok_od>2005</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Prováděcí projekt fyzické infrastruktury MAN Brno</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>33</id>
+<zakaznik>E.ON IS Czech Republic s.r.o.</zakaznik>
+<rok_od>2004</rok_od>
+<rok_do>2004</rok_do>
+<projekt>Příprava projektu konsolidace národní korporátní sítě EONu v ČR</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>36</id>
+<zakaznik>Jihomoravská energetika, a.s.</zakaznik>
+<rok_od>2004</rok_od>
+<rok_do>2004</rok_do>
+<projekt>Studie proveditelnosti sítě WAN JME a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>38</id>
+<zakaznik>BroadNet Czech, a.s.</zakaznik>
+<rok_od>2004</rok_od>
+<rok_do>2004</rok_do>
+<projekt>Auditní zpráva sítě Broadnet se zaměřením na PoP</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>44</id>
+<zakaznik>Jihomoravská energetika, a.s.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2004</rok_do>
+<projekt>Studie proveditelnosti sítě MAN JME</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>50</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Netflow collector pro L2+L3 SW-AD</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>43</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Implementace IDS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>41</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Projektování QoS a ACL subsystému (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>40</id>
+<zakaznik>Jihomoravská plynárenská, a.s.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Technický projekt areálové sítě LAN JMP, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>39</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Studie proveditelnosti a technický projekt - accesslist (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>51</id>
+<zakaznik>Severomoravská energetika, a. s.</zakaznik>
+<rok_od>2003</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Studie proveditelnosti sítě WAN SME</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>89</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2005</rok_do>
+<projekt>Služby systémové podpory TransGas, a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>104</id>
+<zakaznik>DAMOVO Česká republika s.r.o.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Smlouva o poskytování servisních služeb na datovou síť ČNB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>98</id>
+<zakaznik>Severomoravská energetika, a. s.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2002</rok_do>
+<projekt>Analýza komunikační ifrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>99</id>
+<zakaznik>Jihomoravská plynárenská, a.s.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2002</rok_do>
+<projekt>Základní audit areálové MAN/LAN infrastruktury</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>100</id>
+<zakaznik>IBM Česká republika, spol. s r.o.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2002</rok_do>
+<projekt>Instalace systému IDS (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>103</id>
+<zakaznik>EN-DATA a.s.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2002</rok_do>
+<projekt>MPLS síť ZČEnet</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>95</id>
+<zakaznik>BDO IT a.s.</zakaznik>
+<rok_od>2002</rok_od>
+<rok_do>2002</rok_do>
+<projekt>Smlouva o poskytování poradenských služeb</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>77</id>
+<zakaznik>ERICSSON spol. s r.o.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2003</rok_do>
+<projekt>Smlouva o poskytování odborných servisních služeb na datovou síť ČNB a technická zařízení této sítě dodaných firmou Ericsson</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>73</id>
+<zakaznik>ERICSSON spol. s r.o.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2001</rok_do>
+<projekt>Technická podpora komunikační infrastruktury ČNB</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>78</id>
+<zakaznik>Logica Systems, s.r.o.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2001</rok_do>
+<projekt>Nepřímý audit komunikační infrastruktury STE</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>79</id>
+<zakaznik>Pražská plynárenská, a.s.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2001</rok_do>
+<projekt>Projekt rekonstrukce LAN</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>83</id>
+<zakaznik>Corpus Solutions a.s.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2001</rok_do>
+<projekt>Design LAN pro TransGas a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>86</id>
+<zakaznik>KPMG Česká republika,s.r.o.</zakaznik>
+<rok_od>2001</rok_od>
+<rok_do>2001</rok_do>
+<projekt>Analýza konfigurace firewallů</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>65</id>
+<zakaznik>NEOS Computer a.s.</zakaznik>
+<rok_od>2000</rok_od>
+<rok_do>2000</rok_do>
+<projekt>Technická podpora, projekt, konfigurace MAN (bankovní sektor)</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>55</id>
+<zakaznik>ERICSSON spol. s r.o.</zakaznik>
+<rok_od>1999</rok_od>
+<rok_do>1999</rok_do>
+<projekt>Realizace sítí WAN a MAN pro JME a.s.</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>57</id>
+<zakaznik>Česká spořitelna, a.s.</zakaznik>
+<rok_od>1999</rok_od>
+<rok_do>1999</rok_do>
+<projekt>Odborný komentář dokumentu &quot;Pražská metropolitní síť České spořitelny, Studie proveditelnosti&quot;</projekt>
+</q_contract_web_2>
+<q_contract_web_2>
+<id>61</id>
+<zakaznik>ERICSSON spol. s r.o.</zakaznik>
+<rok_od>1999</rok_od>
+<rok_do>1999</rok_do>
+<projekt>Podpora a konfigurace komunikační infrastruktury ČNB</projekt>
+</q_contract_web_2>
+</dataroot>

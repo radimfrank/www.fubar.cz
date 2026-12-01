@@ -1,0 +1,12 @@
+.DS_Store
+.claude/
+
+# old copies of the website, not part of the new one
+OLD/
+Puvodni/
+
+# work profiles (PDFs), no longer linked from the website
+NEW/soubory/
+
+# local backups
+Backup/
